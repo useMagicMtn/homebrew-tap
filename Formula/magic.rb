@@ -2,10 +2,10 @@
 class Magic < Formula
   desc "Command-line client for MagicMtn"
   homepage "https://magicmtn.ai"
-  url "https://magicmtn-cli-993499103295.s3.us-east-2.amazonaws.com/releases/1.3.0/magic-darwin-arm64", using: :nounzip
-  version "1.3.0"
+  url "https://magicmtn-cli-993499103295.s3.us-east-2.amazonaws.com/releases/1.3.1/magic-darwin-arm64", using: :nounzip
+  version "1.3.1"
   version_scheme 2
-  sha256 "9130ef40eabb7413ae28b0d2b0c40e1c1e418451d2812b45431a1ade0b37a639"
+  sha256 "f50088f38bf7644af910e4ec4f7eb7221ee0f6ec4176b964d69cf0136889c6a7"
 
   depends_on :macos
   depends_on arch: :arm64
